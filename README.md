@@ -11,7 +11,7 @@ In this activity I connected Spark SQL to an external database (SQLite over JDBC
 ## Files
 
 - `CO3_Activity3.ipynb` : full notebook (code and outputs)
-- `Activity_3_Report` : report with screenshots
+- `Report.pdf` : report with screenshots
 - `olist_output/category_revenue/` : final result saved as Parquet (Snappy)
 - `screenshots/` : Spark UI and notebook screenshots
 
